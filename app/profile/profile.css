@@ -1,0 +1,406 @@
+/* =========================
+   PROFILE PAGE
+========================= */
+
+.profile-page {
+  min-height: 100vh;
+  background: #FFFFF0;
+  color: #29452B;
+  padding-bottom: 60px;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.profile-nav {
+  width: 100%;
+  height: 78px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 6%;
+
+  background: #FFFEFB;
+
+  border-bottom: 1px solid #C5D0BD;
+}
+
+
+/* =========================
+   LOGO
+========================= */
+
+.profile-logo {
+  display: flex;
+  align-items: center;
+}
+
+.profile-logo img {
+  width: 190px;
+  height: auto;
+  display: block;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.profile-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.profile-nav-links a {
+  text-decoration: none;
+
+  color: #29452B;
+
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.profile-nav-links a:hover {
+  color: #78916F;
+}
+
+.profile-nav-links a.active {
+  color: #617A59;
+  font-weight: 700;
+}
+
+
+/* =========================
+   PAGE HEADING
+========================= */
+
+.profile-heading {
+  width: 100%;
+
+  padding: 35px 6%;
+
+  background: #FFFEFB;
+
+  border-bottom: 1px solid #C5D0BD;
+}
+
+.profile-heading h1 {
+  margin: 0;
+
+  color: #29452B;
+
+  font-size: 25px;
+  font-weight: 600;
+}
+
+
+/* =========================
+   PROFILE CARD
+========================= */
+
+.profile-card {
+  width: 500px;
+  max-width: calc(100% - 30px);
+
+  margin: 40px auto 25px;
+
+  background: #FFFEFB;
+
+  border: 1px solid #C5D0BD;
+  border-radius: 14px;
+
+  overflow: hidden;
+
+  box-shadow: 0 8px 25px rgba(41, 69, 43, 0.07);
+}
+
+
+/* =========================
+   PROFILE INFORMATION
+========================= */
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+
+  padding: 40px 30px 30px;
+}
+
+
+/* =========================
+   PROFILE AVATAR
+========================= */
+
+.profile-avatar {
+  width: 105px;
+  height: 105px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 16px;
+
+  border-radius: 50%;
+
+  background: #C5D0BD;
+}
+
+.profile-avatar span {
+  font-size: 50px;
+}
+
+
+/* =========================
+   STUDENT NAME
+========================= */
+
+.profile-info h2 {
+  margin: 0 0 7px;
+
+  color: #29452B;
+
+  font-size: 21px;
+  font-weight: 600;
+}
+
+
+/* =========================
+   EMAIL
+========================= */
+
+.profile-email {
+  margin: 0 0 18px;
+
+  color: #60735C;
+
+  font-size: 14px;
+}
+
+
+/* =========================
+   EDIT PROFILE BUTTON
+========================= */
+
+.edit-profile-button {
+  height: 38px;
+
+  padding: 0 18px;
+
+  border: 1px solid #B9C6B0;
+  border-radius: 8px;
+
+  background: #FFFEFB;
+
+  color: #29452B;
+
+  font-family: inherit;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  cursor: pointer;
+}
+
+.edit-profile-button:hover {
+  background: #FFFFF0;
+  border-color: #78916F;
+}
+
+
+/* =========================
+   PROFILE MENU
+========================= */
+
+.profile-menu {
+  width: 100%;
+
+  border-top: 1px solid #C5D0BD;
+}
+
+
+/* =========================
+   MENU ITEMS
+========================= */
+
+.profile-menu-item {
+  width: 100%;
+  height: 64px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 25px;
+
+  border: none;
+  border-bottom: 1px solid #C5D0BD;
+
+  background: #FFFEFB;
+
+  color: #29452B;
+
+  font-family: inherit;
+
+  text-align: left;
+
+  cursor: pointer;
+}
+
+.profile-menu-item:hover {
+  background: #FFFFF0;
+}
+
+
+/* =========================
+   MENU ICON
+========================= */
+
+.menu-icon {
+  width: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-right: 15px;
+
+  color: #617A59;
+
+  font-size: 19px;
+}
+
+
+/* =========================
+   MENU TEXT
+========================= */
+
+.menu-text {
+  flex: 1;
+
+  color: #29452B;
+
+  font-size: 14px;
+  font-weight: 500;
+}
+
+
+/* =========================
+   MENU ARROW
+========================= */
+
+.menu-arrow {
+  color: #60735C;
+
+  font-size: 22px;
+}
+
+
+/* =========================
+   LOGOUT
+========================= */
+
+.profile-menu-item.logout-item {
+  border-bottom: none;
+}
+
+.profile-menu-item.logout-item .menu-icon,
+.profile-menu-item.logout-item .menu-text {
+  color: #B04A4A;
+}
+
+.profile-menu-item.logout-item:hover {
+  background: #FFF5F5;
+}
+
+
+/* =========================
+   BACK HOME
+========================= */
+
+.profile-back-home {
+  display: block;
+
+  width: fit-content;
+
+  margin: 0 auto;
+
+  text-decoration: none;
+
+  color: #60735C;
+
+  font-size: 15px;
+}
+
+.profile-back-home:hover {
+  color: #29452B;
+}
+/* =========================
+   FAVORITES LINK
+========================= */
+
+.profile-menu-item {
+  text-decoration: none;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .profile-nav {
+    height: auto;
+
+    padding: 18px 20px;
+
+    flex-direction: column;
+
+    gap: 15px;
+  }
+
+  .profile-logo img {
+    width: 170px;
+  }
+
+  .profile-nav-links {
+    gap: 22px;
+  }
+
+  .profile-heading {
+    padding: 25px 20px;
+  }
+
+  .profile-heading h1 {
+    font-size: 22px;
+  }
+
+  .profile-card {
+    margin-top: 25px;
+  }
+
+  .profile-info {
+    padding: 30px 20px 25px;
+  }
+
+  .profile-avatar {
+    width: 95px;
+    height: 95px;
+  }
+
+  .profile-avatar span {
+    font-size: 45px;
+  }
+
+  .profile-menu-item {
+    padding: 0 18px;
+  }
+}

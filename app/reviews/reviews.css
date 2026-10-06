@@ -1,0 +1,270 @@
+/* =========================================
+   REVIEWS PAGE
+   ========================================= */
+
+.reviews-page {
+  min-height: 100vh;
+  background: #FFFFF0;
+  color: #29452B;
+  padding-bottom: 60px;
+}
+
+
+/* =========================================
+   NAVBAR
+   ========================================= */
+
+.reviews-nav {
+  width: 100%;
+  height: 64px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 6%;
+
+  background: #FFFFFF;
+  border-bottom: 1px solid #DDE4D8;
+}
+
+.reviews-logo img {
+  width: 120px;
+  display: block;
+}
+
+.reviews-profile-link {
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: #E7EDE2;
+  color: #78916F;
+
+  text-decoration: none;
+  font-size: 12px;
+}
+
+
+/* =========================================
+   PAGE HEADER
+   ========================================= */
+
+.reviews-header {
+  width: 88%;
+  max-width: 850px;
+
+  margin: 0 auto;
+
+  padding: 50px 0 30px;
+}
+
+.reviews-header h1 {
+  margin: 0 0 8px;
+
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+
+  color: #29452B;
+}
+
+.reviews-header p {
+  margin: 0;
+
+  color: #60735C;
+  font-size: 14px;
+}
+
+
+/* =========================================
+   REVIEW LIST
+   ========================================= */
+
+.reviews-list {
+  width: 88%;
+  max-width: 850px;
+
+  margin: 0 auto;
+}
+
+
+/* =========================================
+   REVIEW CARD
+   ========================================= */
+
+.review-card {
+  position: relative;
+
+  margin-bottom: 20px;
+  padding: 28px 30px;
+
+  background: #FFFFFF;
+
+  border: 1px solid #D5DED0;
+  border-radius: 14px;
+
+  box-shadow: 0 4px 15px rgba(41, 69, 43, 0.05);
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 7px 20px rgba(41, 69, 43, 0.08);
+}
+
+
+/* =========================================
+   BOARDING HOUSE NAME
+   ========================================= */
+
+.review-card h2 {
+  margin: 0 0 6px;
+
+  font-size: 19px;
+  font-weight: 600;
+
+  color: #29452B;
+}
+
+
+/* =========================================
+   REVIEW DATE
+   ========================================= */
+
+.review-date {
+  margin: 0;
+
+  font-size: 12px;
+  color: #8A9685;
+}
+
+
+/* =========================================
+   RATING
+   ========================================= */
+
+.review-rating {
+  display: inline-flex;
+  align-items: center;
+
+  margin-top: 20px;
+  margin-bottom: 15px;
+
+  padding: 6px 10px;
+
+  background: #E8EEE4;
+  border-radius: 7px;
+
+  color: #617A59;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+
+/* =========================================
+   REVIEW TEXT
+   ========================================= */
+
+.review-text {
+  max-width: 700px;
+
+  margin: 0;
+
+  color: #60735C;
+
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   EDIT BUTTON
+   ========================================= */
+
+.edit-review {
+  margin-top: 20px;
+
+  padding: 9px 17px;
+
+  border: 1px solid #78916F;
+  border-radius: 7px;
+
+  background: #FFFFFF;
+
+  color: #617A59;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.edit-review:hover {
+  background: #78916F;
+  color: #FFFFFF;
+}
+
+
+/* =========================================
+   BACK TO PROFILE
+   ========================================= */
+
+.reviews-back-profile {
+  display: block;
+
+  width: fit-content;
+
+  margin: 35px auto 0;
+
+  color: #60735C;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  transition: color 0.2s ease;
+}
+
+.reviews-back-profile:hover {
+  color: #29452B;
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 700px) {
+
+  .reviews-nav {
+    padding: 0 5%;
+  }
+
+  .reviews-header {
+    width: 90%;
+    padding-top: 35px;
+  }
+
+  .reviews-header h1 {
+    font-size: 27px;
+  }
+
+  .reviews-list {
+    width: 90%;
+  }
+
+  .review-card {
+    padding: 22px;
+  }
+
+}

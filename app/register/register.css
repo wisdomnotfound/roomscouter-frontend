@@ -1,0 +1,313 @@
+/* =========================
+   REGISTER PAGE
+========================= */
+
+.register-page {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background: #FFFFF0;
+
+  padding: 45px 20px;
+}
+
+
+/* =========================
+   ROOMSCOUTER LOGO
+========================= */
+
+.register-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-bottom: 25px;
+}
+
+.register-logo img {
+  width: 300px;
+  height: auto;
+
+  display: block;
+}
+
+
+/* =========================
+   REGISTER CARD
+========================= */
+
+.register-card {
+  width: 500px;
+  max-width: 100%;
+
+  background: #FFFEFB;
+
+  border: 1px solid #C5D0BD;
+  border-radius: 17px;
+
+  padding: 45px 50px;
+
+  box-shadow: 0 8px 25px rgba(41, 69, 43, 0.08);
+}
+
+
+/* =========================
+   REGISTER TITLE
+========================= */
+
+.register-card h1 {
+  margin: 0 0 45px;
+
+  text-align: center;
+
+  font-size: 25px;
+  font-weight: 600;
+
+  color: #29452B;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.register-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* =========================
+   INPUT BOX
+========================= */
+
+.register-input {
+  width: 100%;
+  height: 55px;
+
+  display: flex;
+  align-items: center;
+
+  background: #FFFFF0;
+
+  border: 1px solid #B9C6B0;
+  border-radius: 14px;
+
+  padding: 0 15px;
+
+  margin-bottom: 17px;
+}
+
+
+.register-input:focus-within {
+  border-color: #78916F;
+}
+
+
+/* =========================
+   INPUT ICON
+========================= */
+
+.register-icon {
+  width: 30px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-right: 10px;
+
+  font-size: 17px;
+
+  color: #29452B;
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+.register-input input {
+  flex: 1;
+
+  height: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  font-family: inherit;
+
+  font-size: 15px;
+
+  color: #29452B;
+}
+
+
+.register-input input::placeholder {
+  color: #60735C;
+}
+
+
+/* =========================
+   ROLE TITLE
+========================= */
+
+.role-title {
+  margin: 8px 0 10px;
+
+  font-size: 14px;
+
+  color: #29452B;
+}
+
+
+/* =========================
+   ROLE OPTIONS
+========================= */
+
+.role-options {
+  display: flex;
+  align-items: center;
+
+  gap: 25px;
+
+  margin-bottom: 30px;
+
+  font-size: 14px;
+
+  color: #29452B;
+}
+
+
+.role-options label {
+  display: flex;
+  align-items: center;
+
+  gap: 6px;
+
+  cursor: pointer;
+}
+
+
+.role-options input {
+  accent-color: #78916F;
+}
+
+
+/* =========================
+   CREATE ACCOUNT BUTTON
+========================= */
+
+.create-account-button {
+  width: 255px;
+  height: 60px;
+
+  align-self: center;
+
+  border: none;
+  border-radius: 15px;
+
+  background: #78916F;
+
+  color: #FFFFF0;
+
+  font-family: inherit;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.create-account-button:hover {
+  background: #617A59;
+}
+
+
+/* =========================
+   LOGIN TEXT
+========================= */
+
+.login-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 8px;
+
+  margin-top: 28px;
+
+  font-size: 13px;
+
+  color: #60735C;
+}
+
+
+.login-text a {
+  text-decoration: none;
+
+  color: #29452B;
+
+  font-weight: 700;
+}
+
+
+.login-text a:hover {
+  color: #78916F;
+
+  text-decoration: underline;
+}
+
+
+/* =========================
+   BACK HOME
+========================= */
+
+.register-back-home {
+  display: block;
+
+  width: fit-content;
+
+  margin: 35px auto 0;
+
+  text-decoration: none;
+
+  font-size: 15px;
+
+  color: #60735C;
+}
+
+
+.register-back-home:hover {
+  color: #29452B;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .register-page {
+    padding: 30px 20px;
+  }
+
+  .register-logo img {
+    width: 250px;
+  }
+
+  .register-card {
+    padding: 35px 25px;
+  }
+
+  .create-account-button {
+    width: 100%;
+  }
+}

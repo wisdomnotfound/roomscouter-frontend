@@ -1,0 +1,507 @@
+/* =========================
+   NAVBAR
+========================= */
+
+nav {
+  height: 78px;
+  padding: 0 6%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #FFFEFB;
+
+  border-bottom: 1px solid #C5D0BD;
+}
+
+nav .brand {
+  display: flex;
+  align-items: center;
+}
+
+/* KEEP LOGO SIZE */
+
+nav .site-logo {
+  width: 300px;
+  height: 80px;
+  object-fit: contain;
+}
+
+/* NAVIGATION */
+
+nav div:last-child {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+
+nav div:last-child a {
+  position: relative;
+
+  text-decoration: none;
+
+  color: #29452B;
+
+  font-size: 16px;
+  font-weight: 500;
+}
+
+nav div:last-child a:hover {
+  color: #617A59;
+}
+
+/* LOGIN + REGISTER */
+
+nav div:last-child a[href="/login"],
+nav div:last-child a[href="/register"] {
+  background: #29452B;
+  color: #FFFEFB;
+
+  padding: 10px 20px;
+  border-radius: 8px;
+
+  text-decoration: none;
+}
+
+nav div:last-child a[href="/login"]:hover,
+nav div:last-child a[href="/register"]:hover {
+  background: #617A59;
+  color: #FFFEFB;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+  min-height: 440px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 70px 6%;
+
+  background: #e4eadb;
+}
+
+.hero-content {
+  width: 55%;
+}
+
+.hero h1 {
+  max-width: 650px;
+
+  font-family: Roboto, sans-serif;
+
+  font-size: 70px;
+  line-height: 1.08;
+
+  font-weight: 500;
+
+  color: #29452b;
+
+  margin-bottom: 22px;
+}
+
+.hero p {
+  font-size: 25px;
+  line-height: 1.6;
+
+  color: #60735c;
+
+  margin-bottom: 32px;
+}
+
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-box {
+  width: 650px;
+  max-width: 100%;
+
+  display: flex;
+
+  background: #FFFEFB;
+
+  border: 1px solid #b9c6b0;
+
+  border-radius: 30px;
+
+  padding: 5px;
+}
+
+.search-box input {
+  flex: 1;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  padding: 15px 20px;
+
+  font-size: 16px;
+
+  color: #29452b;
+}
+
+.search-box input::placeholder {
+  color: #7b8875;
+}
+
+.search-box button {
+  border: none;
+
+  border-radius: 25px;
+
+  padding: 13px 32px;
+
+  background: #78916f;
+
+  color: #fffff0;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: #617a59;
+}
+
+
+/* =========================
+   BLANK HERO IMAGE
+========================= */
+
+.hero-image {
+  width: 42%;
+  height: 350px;
+
+  margin-left: 40px;
+
+  background: #e4eadb;
+
+  border-radius: 170px 0 0 170px;
+}
+
+
+/* =========================
+   FEATURED SECTION
+========================= */
+
+.featured {
+  padding: 65px 6% 80px;
+
+  background: #fffff0;
+}
+
+.featured > h2 {
+  margin-bottom: 35px;
+
+  font-size: 28px;
+
+  font-weight: 500;
+
+  letter-spacing: 5px;
+
+  color: #29452b;
+}
+
+
+/* =========================
+   PROPERTY GRID
+========================= */
+
+.property-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 35px;
+}
+
+
+/* =========================
+   PROPERTY CARD
+========================= */
+
+.property-card {
+  width: 100%;
+
+  background: #FFFEFB;
+
+  border: 1px solid #c5d0bd;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+  transition: transform 0.2s ease;
+}
+
+.property-card:hover {
+  transform: translateY(-5px);
+}
+
+
+/* =========================
+   PROPERTY IMAGE
+========================= */
+
+.property-image {
+  height: 230px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  background: #c8d2bd;
+
+  color: #71816b;
+
+  font-size: 18px;
+}
+
+
+/* =========================
+   PROPERTY INFORMATION
+========================= */
+
+.property-info {
+  padding: 25px;
+}
+
+.property-info h3 {
+   font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+
+  font-size: 25px;
+
+  font-weight: 500;
+
+  color: #29452b;
+
+  margin-bottom: 12px;
+}
+
+.property-info p {
+  font-size: 15px;
+
+  color: #64735e;
+
+  margin-bottom: 18px;
+}
+
+.property-info strong {
+  font-size: 22px;
+
+  color: #4d684b;
+}
+
+
+/* =========================
+   SEE MORE
+========================= */
+
+.see-more {
+  display: block;
+
+  width: fit-content;
+
+  margin-left: auto;
+  margin-top: 28px;
+
+  text-decoration: none;
+
+  color: #60775c;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  letter-spacing: 1px;
+}
+
+.see-more:hover {
+  color: #29452b;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+  nav {
+    padding: 0 25px;
+  }
+
+  nav div {
+    gap: 18px;
+  }
+
+  .hero {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    padding: 55px 25px;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .hero-image {
+    width: 100%;
+
+    height: 250px;
+
+    margin: 35px 0 0;
+
+    border-radius: 30px;
+  }
+
+  .property-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .featured {
+    padding: 50px 25px;
+  }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  nav {
+    height: auto;
+
+    padding: 20px;
+
+    flex-direction: column;
+
+    gap: 20px;
+  }
+
+  nav div {
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .search-box {
+    flex-direction: column;
+
+    border-radius: 15px;
+  }
+
+  .search-box button {
+    width: 100%;
+  }
+}
+
+/* =========================
+   REGISTER
+========================= */
+
+.register-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-top: 32px;
+
+  font-size: 13px;
+
+  color: #60735c;
+}
+
+.register-text a {
+  text-decoration: none;
+
+  color: #29452b;
+
+  font-weight: 700;
+}
+
+.register-text a:hover {
+  color: #78916f;
+  text-decoration: underline;
+}
+
+
+/* =========================
+   BACK HOME
+========================= */
+
+.back-home {
+  align-self: center;
+
+  margin-top: 45px;
+
+  text-decoration: none;
+
+  font-size: 16px;
+
+  color: #60735c;
+}
+
+.back-home:hover {
+  color: #29452b;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .login-page {
+    padding: 30px 20px;
+  }
+
+  .login-logo {
+    font-size: 22px;
+  }
+
+  .login-card {
+    width: 100%;
+
+    min-height: auto;
+
+    padding: 35px 25px;
+  }
+
+  .login-card h1 {
+    margin-bottom: 55px;
+  }
+
+  .login-button {
+    width: 100%;
+  }
+
+  .register-text {
+    gap: 20px;
+  }
+}

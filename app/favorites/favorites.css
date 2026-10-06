@@ -1,0 +1,348 @@
+/* =========================
+   FAVORITES PAGE
+========================= */
+
+.favorites-page {
+  min-height: 100vh;
+
+  background: #FFFFF0;
+
+  color: #29452B;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.favorites-nav {
+  width: 100%;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 20px;
+
+  background: #FFFEFB;
+
+  border-bottom: 1px solid #C5D0BD;
+}
+
+
+/* =========================
+   LOGO
+========================= */
+
+.favorites-logo {
+  display: flex;
+  align-items: center;
+}
+
+.favorites-logo img {
+  width: 115px;
+  height: auto;
+
+  display: block;
+}
+
+
+/* =========================
+   PROFILE ICON
+========================= */
+
+.profile-link {
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #E4EADB;
+
+  text-decoration: none;
+}
+
+.profile-link span {
+  color: #78916F;
+
+  font-size: 14px;
+}
+
+
+/* =========================
+   PAGE HEADER
+========================= */
+
+.favorites-header {
+  padding: 20px 20px 12px;
+}
+
+.favorites-header h1 {
+  margin: 0;
+
+  color: #29452B;
+
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.favorites-header h1 span {
+  color: #617A59;
+}
+
+
+/* =========================
+   FAVORITES GRID
+========================= */
+
+.favorites-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 14px;
+
+  padding: 8px 20px 40px;
+}
+
+
+/* =========================
+   FAVORITE CARD
+========================= */
+
+.favorite-card {
+  overflow: hidden;
+
+  background: #FFFEFB;
+
+  border: 1px solid #C5D0BD;
+
+  border-radius: 10px;
+
+  box-shadow: 0 3px 10px rgba(41, 69, 43, 0.06);
+}
+
+
+/* =========================
+   PROPERTY IMAGE
+========================= */
+
+.favorite-image {
+  position: relative;
+
+  width: 100%;
+  height: 135px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #C8D2BD;
+
+  color: #71816B;
+
+  font-size: 13px;
+}
+
+
+/* =========================
+   HEART BUTTON
+========================= */
+
+.favorite-heart {
+  position: absolute;
+
+  top: 8px;
+  right: 8px;
+
+  width: 27px;
+  height: 27px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #FFFEFB;
+
+  color: #617A59;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.favorite-heart:hover {
+  background: #C5D0BD;
+
+  color: #29452B;
+}
+
+
+/* =========================
+   CARD INFORMATION
+========================= */
+
+.favorite-info {
+  padding: 10px;
+}
+
+
+/* =========================
+   PROPERTY NAME
+========================= */
+
+.favorite-info h2 {
+  margin: 0 0 4px;
+
+  color: #29452B;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  line-height: 1.2;
+}
+
+
+/* =========================
+   PRICE
+========================= */
+
+.favorite-info strong {
+  display: block;
+
+  margin-bottom: 3px;
+
+  color: #4D684B;
+
+  font-size: 12px;
+}
+
+
+/* =========================
+   DISTANCE
+========================= */
+
+.favorite-info p {
+  margin: 0 0 5px;
+
+  color: #60735C;
+
+  font-size: 10px;
+}
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.favorite-features {
+  margin-bottom: 5px;
+
+  color: #60735C;
+
+  font-size: 9px;
+}
+
+
+/* =========================
+   RATING
+========================= */
+
+.favorite-rating {
+  color: #78916F;
+
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.favorite-rating span {
+  color: #7B8875;
+
+  font-weight: 400;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 800px) {
+
+  .favorites-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 500px) {
+
+  .favorites-nav {
+    height: 55px;
+
+    padding: 0 15px;
+  }
+
+  .favorites-logo img {
+    width: 105px;
+  }
+
+  .favorites-header {
+    padding: 18px 15px 10px;
+  }
+
+  .favorites-header h1 {
+    font-size: 20px;
+  }
+
+  .favorites-grid {
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 8px;
+
+    padding: 8px 15px 30px;
+  }
+
+  .favorite-image {
+    height: 105px;
+  }
+
+  .favorite-info {
+    padding: 8px;
+  }
+
+  .favorite-info h2 {
+    font-size: 11px;
+  }
+
+  .favorite-info strong {
+    font-size: 10px;
+  }
+
+  .favorite-info p {
+    font-size: 9px;
+  }
+
+  .favorite-features {
+    font-size: 8px;
+  }
+
+  .favorite-rating {
+    font-size: 9px;
+  }
+
+}
