@@ -14,39 +14,65 @@
 ========================= */
 
 .admin-properties-header {
-  height: 75px;
+  width: 100%;
+  height: 90px;
   padding: 0 60px;
+
+  box-sizing: border-box;
 
   display: flex;
   align-items: center;
   justify-content: space-between;
 
   background: #FFFEFB;
+
   border-bottom: 1px solid #C5D0BD;
 }
 
-.admin-properties-header h1 {
-  margin: 0;
-  font-family: Georgia, serif;
-  font-size: 25px;
-  color: #29452B;
+
+/* =========================
+   LOGO
+========================= */
+
+.admin-properties-logo {
+  width: 300px;
+  height: 80px;
+
+  max-width: 300px;
+  max-height: 80px;
+
+  display: block;
+
+  object-fit: contain;
 }
 
-.admin-properties-header div {
+
+/* =========================
+   HEADER NAVIGATION
+========================= */
+
+.admin-properties-nav {
   display: flex;
   align-items: center;
   gap: 25px;
 }
 
-.admin-properties-header a {
+.admin-properties-nav a {
   text-decoration: none;
+
   color: #78916F;
+
   font-size: 14px;
   font-weight: 700;
 }
 
-.admin-properties-header span {
+.admin-properties-nav a:hover {
+  color: #29452B;
+}
+
+.admin-properties-nav span {
   color: #60735C;
+
   font-size: 14px;
 }
 
@@ -58,6 +84,7 @@
 .admin-properties-container {
   width: 1100px;
   max-width: calc(100% - 40px);
+
   margin: 45px auto;
 }
 
@@ -70,24 +97,33 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+
   margin-bottom: 30px;
 }
 
 .properties-title h2 {
   margin: 0 0 8px;
+
   font-family: Georgia, serif;
+
   font-size: 32px;
+
   color: #29452B;
 }
 
 .properties-title p {
   margin: 0;
+
   color: #60735C;
+
+  font-size: 15px;
 }
 
 .back-admin {
   text-decoration: none;
+
   color: #60735C;
+
   font-size: 14px;
 }
 
@@ -102,23 +138,32 @@
 
 .property-filter {
   display: flex;
+
   gap: 15px;
+
   margin-bottom: 25px;
 }
 
 .property-filter input,
 .property-filter select {
   height: 45px;
+
   box-sizing: border-box;
 
   border: 1px solid #B9C6B0;
+
   border-radius: 10px;
 
   background: #FFFEFB;
+
   padding: 0 15px;
 
   font-family: inherit;
+
+  font-size: 14px;
+
   color: #29452B;
+
   outline: none;
 }
 
@@ -142,7 +187,9 @@
 
 .admin-property-list {
   display: flex;
+
   flex-direction: column;
+
   gap: 15px;
 }
 
@@ -153,14 +200,21 @@
 
 .admin-property-card {
   min-height: 125px;
+
   padding: 18px;
 
   display: flex;
+
   align-items: center;
+
   gap: 20px;
 
+  box-sizing: border-box;
+
   background: #FFFEFB;
+
   border: 1px solid #C5D0BD;
+
   border-radius: 15px;
 }
 
@@ -172,22 +226,26 @@
 .admin-property-image {
   width: 150px;
   height: 100px;
+
   flex-shrink: 0;
 
   display: flex;
+
   align-items: center;
   justify-content: center;
 
   background: #C8D2BD;
+
   border-radius: 10px;
 
   color: #60735C;
+
   font-size: 12px;
 }
 
 
 /* =========================
-   PROPERTY INFO
+   PROPERTY INFORMATION
 ========================= */
 
 .admin-property-info {
@@ -196,13 +254,17 @@
 
 .admin-property-info h3 {
   margin: 0 0 7px;
+
   color: #29452B;
+
   font-size: 18px;
 }
 
 .admin-property-info p {
   margin: 4px 0;
+
   color: #60735C;
+
   font-size: 14px;
 }
 
@@ -213,53 +275,66 @@
 
 .property-status {
   display: inline-block;
+
   margin-top: 8px;
+
   padding: 6px 12px;
 
   border-radius: 20px;
 
   font-size: 12px;
+
   font-weight: 700;
 }
 
 .pending-status {
   background: #E4EADB;
+
   color: #60735C;
 }
 
 .approved-status {
   background: #DCE8D8;
+
   color: #29452B;
 }
 
 .rejected-status {
   background: #F0DFDF;
+
   color: #8A5555;
 }
 
 
 /* =========================
-   ACTIONS
+   ACTION BUTTONS
 ========================= */
 
 .admin-property-actions {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
   width: 100px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
 }
 
 .admin-property-actions button {
   height: 35px;
 
   border: 1px solid #B9C6B0;
+
   border-radius: 8px;
 
   background: #FFFEFB;
+
   color: #60735C;
 
   font-family: inherit;
+
   font-size: 13px;
+
   font-weight: 600;
 
   cursor: pointer;
@@ -267,12 +342,15 @@
 
 .admin-property-actions button:hover {
   border-color: #78916F;
+
   color: #29452B;
 }
 
 .admin-property-actions .approve-button {
   background: #78916F;
+
   border-color: #78916F;
+
   color: #FFFFF0;
 }
 
@@ -292,7 +370,18 @@
 @media (max-width: 700px) {
 
   .admin-properties-header {
-    padding: 0 20px;
+    height: auto;
+    min-height: 75px;
+
+    padding: 10px 20px;
+  }
+
+  .admin-properties-logo {
+    width: 150px;
+    height: 50px;
+
+    max-width: 150px;
+    max-height: 50px;
   }
 
   .admin-properties-container {
@@ -301,6 +390,7 @@
 
   .properties-title {
     align-items: flex-start;
+
     gap: 15px;
   }
 
@@ -314,6 +404,7 @@
 
   .admin-property-card {
     flex-direction: column;
+
     align-items: stretch;
   }
 
@@ -323,6 +414,7 @@
 
   .admin-property-actions {
     width: 100%;
+
     flex-direction: row;
   }
 

@@ -4,29 +4,48 @@ export default function AdminDashboard() {
   return (
     <main className="admin-dashboard">
 
-      {/* HEADER */}
+      {/* =========================
+          HEADER
+      ========================= */}
+
       <header className="admin-header">
+
         <img
-  src="/Scouter.png"
-  alt="ROOMSCOUTER"
-  className="owner-logo"
-/>
+          src="/Scouter.png"
+          alt="ROOMSCOUTER"
+          className="admin-logo"
+        />
 
         <div className="admin-profile">
           <span>Admin</span>
-          <div className="admin-avatar">●</div>
+
+          <div className="admin-avatar">
+            ●
+          </div>
         </div>
+
       </header>
 
-      {/* WELCOME */}
+
+      {/* =========================
+          WELCOME
+      ========================= */}
+
       <section className="admin-welcome">
+
         <h2>Welcome back, Admin!</h2>
+
         <p>
           Manage users, properties, and boarding house listings.
         </p>
+
       </section>
 
-      {/* SUMMARY */}
+
+      {/* =========================
+          SUMMARY
+      ========================= */}
+
       <section className="admin-stats">
 
         <div className="admin-stat-card">
@@ -50,85 +69,125 @@ export default function AdminDashboard() {
         </div>
 
       </section>
-{/* MANAGEMENT */}
-<section className="admin-management">
 
-  <div className="admin-section-heading">
-    <h2>Management</h2>
-  </div>
 
-  <div className="admin-management-grid">
+      {/* =========================
+          MANAGEMENT
+      ========================= */}
 
-    <a href="/admin/users" className="admin-management-card">
-      <h3>Users</h3>
-      <p>Manage student and owner accounts.</p>
-      <span>Manage →</span>
-    </a>
+      <section className="admin-management">
 
-    <a href="/admin/properties" className="admin-management-card">
-      <h3>Properties</h3>
-      <p>Review and manage boarding house listings.</p>
-      <span>Manage →</span>
-    </a>
+        <div className="admin-section-heading">
+          <h2>Management</h2>
+        </div>
 
-    <a href="/admin/reports" className="admin-management-card">
-      <h3>Reports</h3>
-      <p>Review reported users and properties.</p>
-      <span>Review →</span>
-    </a>
+        <div className="admin-management-grid">
 
-    <a href="/admin/settings" className="admin-management-card">
-      <h3>Settings</h3>
-      <p>Manage system settings and administration.</p>
-      <span>Open →</span>
-    </a>
+          <a
+            href="/admin/users"
+            className="admin-management-card"
+          >
+            <h3>Users</h3>
+            <p>Manage student and owner accounts.</p>
+            <span>Manage →</span>
+          </a>
 
-  </div>
+          <a
+            href="/admin/properties"
+            className="admin-management-card"
+          >
+            <h3>Properties</h3>
+            <p>Review and manage boarding house listings.</p>
+            <span>Manage →</span>
+          </a>
 
-</section>
-{/* RECENT LISTINGS */}
-<section className="admin-listings">
+          <a
+            href="/admin/reports"
+            className="admin-management-card"
+          >
+            <h3>Reports</h3>
+            <p>Review reported users and properties.</p>
+            <span>Review →</span>
+          </a>
 
-  <div className="admin-section-heading">
-    <h2>Recent Listings</h2>
-    <a href="/admin/properties">View All</a>
-  </div>
+          <a
+            href="/admin/settings"
+            className="admin-management-card"
+          >
+            <h3>Settings</h3>
+            <p>Manage system settings and administration.</p>
+            <span>Open →</span>
+          </a>
 
-  <article className="admin-listing">
+        </div>
 
-    <div className="admin-listing-image">
-      IMAGE
-    </div>
+      </section>
 
-    <div className="admin-listing-info">
-      <h3>Maple Boarding House</h3>
-      <p>Submitted by Owner</p>
-    </div>
 
-    <span className="admin-status pending">
-      Pending
-    </span>
+      {/* =========================
+          RECENT LISTINGS
+      ========================= */}
 
-  </article>
+      <section className="admin-listings">
 
-  <article className="admin-listing">
+        <div className="admin-section-heading">
 
-    <div className="admin-listing-image">
-      IMAGE
-    </div>
+          <h2>Recent Listings</h2>
 
-    <div className="admin-listing-info">
-      <h3>Sunrise Boarding House</h3>
-      <p>Submitted by Owner</p>
-    </div>
+          <a href="/admin/properties">
+            View All
+          </a>
 
-    <span className="admin-status approved">
-      Approved
-    </span>
+        </div>
 
-  </article>
 
-</section>
+        <article className="admin-listing">
+
+          <div className="admin-listing-image">
+            IMAGE
+          </div>
+
+          <div className="admin-listing-info">
+
+            <h3>Maple Boarding House</h3>
+
+            <p>
+              Submitted by Owner
+            </p>
+
+          </div>
+
+          <span className="admin-status pending">
+            Pending
+          </span>
+
+        </article>
+
+
+        <article className="admin-listing">
+
+          <div className="admin-listing-image">
+            IMAGE
+          </div>
+
+          <div className="admin-listing-info">
+
+            <h3>Sunrise Boarding House</h3>
+
+            <p>
+              Submitted by Owner
+            </p>
+
+          </div>
+
+          <span className="admin-status approved">
+            Approved
+          </span>
+
+        </article>
+
+      </section>
+
     </main>
   );
 }

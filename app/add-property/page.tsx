@@ -6,6 +6,7 @@ export default function AddProperty() {
 
       {/* HEADER */}
       <nav className="add-property-nav">
+
         <img
           src="/Scouter.png"
           alt="ROOMSCOUTER"
@@ -16,7 +17,9 @@ export default function AddProperty() {
           <a href="/owner">Dashboard</a>
           <a href="/owner/profile">Profile</a>
         </div>
+
       </nav>
+
 
       {/* PAGE TITLE */}
       <section className="add-property-container">
@@ -27,11 +30,13 @@ export default function AddProperty() {
           Add your boarding house details and create a new listing.
         </p>
 
+
         {/* FORM */}
         <form className="property-form">
 
           {/* BASIC INFORMATION */}
           <section className="form-section">
+
             <h2>Basic Information</h2>
 
             <label>
@@ -49,10 +54,13 @@ export default function AddProperty() {
                 rows={5}
               />
             </label>
+
           </section>
+
 
           {/* LOCATION */}
           <section className="form-section">
+
             <h2>Location</h2>
 
             <label>
@@ -62,10 +70,13 @@ export default function AddProperty() {
                 placeholder="Enter complete address"
               />
             </label>
+
           </section>
+
 
           {/* RENTAL INFORMATION */}
           <section className="form-section">
+
             <h2>Rental Information</h2>
 
             <div className="form-row">
@@ -73,7 +84,9 @@ export default function AddProperty() {
               <label>
                 Room Type
                 <select>
-                  <option value="">Select room type</option>
+                  <option value="">
+                    Select room type
+                  </option>
                   <option>Single Room</option>
                   <option>Shared Room</option>
                   <option>Bed Space</option>
@@ -89,10 +102,13 @@ export default function AddProperty() {
               </label>
 
             </div>
+
           </section>
+
 
           {/* FACILITIES */}
           <section className="form-section">
+
             <h2>Facilities</h2>
 
             <div className="checkbox-grid">
@@ -128,10 +144,13 @@ export default function AddProperty() {
               </label>
 
             </div>
+
           </section>
+
 
           {/* UTILITIES */}
           <section className="form-section">
+
             <h2>Utilities</h2>
 
             <div className="checkbox-grid">
@@ -152,20 +171,26 @@ export default function AddProperty() {
               </label>
 
             </div>
+
           </section>
+
 
           {/* HOUSE RULES */}
           <section className="form-section">
+
             <h2>House Rules</h2>
 
             <textarea
               placeholder="Enter house rules"
               rows={5}
             />
+
           </section>
+
 
           {/* PHOTOS */}
           <section className="form-section">
+
             <h2>Property Photos</h2>
 
             <input
@@ -173,12 +198,17 @@ export default function AddProperty() {
               accept="image/*"
               multiple
             />
+
           </section>
+
 
           {/* BUTTONS */}
           <div className="form-buttons">
 
-            <a href="/owner" className="cancel-button">
+            <a
+              href="/owner"
+              className="cancel-button"
+            >
               Cancel
             </a>
 
