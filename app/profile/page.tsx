@@ -41,7 +41,8 @@ export default function StudentProfile() {
         <div className="profile-info">
 
           <div className="profile-avatar">
-            <span>👤</span>
+            <div className="avatar-head"></div>
+            <div className="avatar-body"></div>
           </div>
 
           <h2>Student</h2>
@@ -64,28 +65,28 @@ export default function StudentProfile() {
         <div className="profile-menu">
 
           <a href="/favorites" className="profile-menu-item">
-          <span className="menu-icon">♥</span>
+            <span className="menu-icon">♥</span>
 
-          <span className="menu-text">
-           My Favorites
-          </span>
+            <span className="menu-text">
+              My Favorites
+            </span>
 
-         <span className="menu-arrow">
-         ›
-         </span>
-         </a>
+            <span className="menu-arrow">
+              ›
+            </span>
+          </a>
 
           <a href="/reviews" className="profile-menu-item">
-          <span className="menu-icon">★</span>
+            <span className="menu-icon">★</span>
 
-          <span className="menu-text">
-           My Reviews
-          </span>
+            <span className="menu-text">
+              My Reviews
+            </span>
 
-         <span className="menu-arrow">
-          ›
-         </span>
-         </a>
+            <span className="menu-arrow">
+              ›
+            </span>
+          </a>
 
           <button className="profile-menu-item">
             <span className="menu-icon">⚙</span>

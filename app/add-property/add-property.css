@@ -1,0 +1,310 @@
+/* =========================
+   ADD PROPERTY PAGE
+========================= */
+
+.add-property-page {
+  min-height: 100vh;
+  background: #FFFFF0;
+  color: #29452B;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.add-property-nav {
+  height: 75px;
+  padding: 0 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #FFFEFB;
+  border-bottom: 1px solid #C5D0BD;
+}
+
+.add-property-logo {
+  width: 180px !important;
+  height: auto !important;
+  max-width: 180px;
+  max-height: 60px;
+  display: block;
+  object-fit: contain;
+}
+
+.add-property-nav div {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.add-property-nav a {
+  text-decoration: none;
+  color: #60735C;
+  font-size: 15px;
+}
+
+.add-property-nav a:hover {
+  color: #29452B;
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.add-property-container {
+  width: 850px;
+  max-width: calc(100% - 40px);
+  margin: 50px auto;
+}
+
+.add-property-container h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 36px;
+  color: #29452B;
+}
+
+.add-property-subtitle {
+  margin: 10px 0 35px;
+  color: #60735C;
+  font-size: 15px;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.property-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+
+/* =========================
+   FORM SECTION
+========================= */
+
+.form-section {
+  background: #FFFEFB;
+  border: 1px solid #C5D0BD;
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.form-section h2 {
+  margin: 0 0 25px;
+  font-size: 21px;
+  color: #29452B;
+}
+
+
+/* =========================
+   LABELS
+========================= */
+
+.form-section label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #29452B;
+}
+
+.form-section label:last-child {
+  margin-bottom: 0;
+}
+
+
+/* =========================
+   INPUTS
+========================= */
+
+.form-section input[type="text"],
+.form-section input[type="number"],
+.form-section select,
+.form-section textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #B9C6B0;
+  border-radius: 10px;
+  background: #FFFFF0;
+  padding: 14px;
+  font-family: inherit;
+  font-size: 15px;
+  color: #29452B;
+  outline: none;
+}
+
+.form-section textarea {
+  resize: vertical;
+}
+
+.form-section input:focus,
+.form-section select:focus,
+.form-section textarea:focus {
+  border-color: #78916F;
+}
+
+
+/* =========================
+   TWO COLUMN ROW
+========================= */
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+
+/* =========================
+   CHECKBOXES
+========================= */
+
+.checkbox-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.checkbox-grid label {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-weight: 400;
+}
+
+.checkbox-grid input {
+  width: 17px;
+  height: 17px;
+  accent-color: #78916F;
+}
+
+
+/* =========================
+   PHOTO UPLOAD
+========================= */
+
+.form-section input[type="file"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px dashed #B9C6B0;
+  border-radius: 10px;
+  background: #FFFFF0;
+  color: #60735C;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 50px;
+}
+
+.cancel-button,
+.save-property-button {
+  min-width: 150px;
+  height: 50px;
+  padding: 0 25px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.cancel-button {
+  border: 1px solid #B9C6B0;
+  background: #FFFEFB;
+  color: #60735C;
+}
+
+.cancel-button:hover {
+  background: #E4EADB;
+}
+
+.save-property-button {
+  border: none;
+  background: #78916F;
+  color: #FFFFF0;
+}
+
+.save-property-button:hover {
+  background: #617A59;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+  .add-property-nav {
+    padding: 0 20px;
+  }
+
+  .add-property-logo {
+    width: 150px !important;
+    max-width: 150px;
+    max-height: 50px;
+  }
+
+  .add-property-nav div {
+    gap: 15px;
+  }
+
+  .add-property-container {
+    margin: 30px auto;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .checkbox-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-section {
+    padding: 22px;
+  }
+
+  .form-buttons {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .cancel-button,
+  .save-property-button {
+    width: 100%;
+  }
+}
+.add-property-logo {
+  width: 180px;
+  height: 55px;
+  max-width: 180px;
+  max-height: 55px;
+  object-fit: contain;
+  display: block;
+}

@@ -177,6 +177,27 @@
 
 
 /* =========================
+   LOGIN ROLE BUTTONS
+========================= */
+
+.login-button {
+  width: 255px;
+  height: 60px;
+  align-self: center;
+  margin-left: auto;
+  margin-right: auto;
+  border: none;
+  border-radius: 15px;
+  background: #78916F;
+  color: #FFFFF0;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+/* =========================
    LOGIN BUTTON
 ========================= */
 
@@ -184,21 +205,21 @@
   width: 255px;
   height: 60px;
 
-  align-self: center;
-
   border: none;
   border-radius: 15px;
 
   background: #78916F;
-
   color: #FFFFF0;
 
   font-family: inherit;
-
   font-size: 16px;
   font-weight: 700;
 
   cursor: pointer;
+}
+
+.login-button:hover {
+  background: #617A59;
 }
 
 

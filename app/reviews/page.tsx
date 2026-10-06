@@ -13,6 +13,7 @@ export default function Reviews() {
       {/* =========================================
           NAVBAR
           ========================================= */}
+
       <nav className="reviews-nav">
 
         {/* LOGO */}
@@ -22,7 +23,10 @@ export default function Reviews() {
 
         {/* PROFILE BUTTON */}
         <a href="/profile" className="reviews-profile-link">
-          ●
+          <div className="profile-icon">
+            <div className="avatar-head"></div>
+            <div className="avatar-body"></div>
+          </div>
         </a>
 
       </nav>
@@ -31,6 +35,7 @@ export default function Reviews() {
       {/* =========================================
           PAGE HEADER
           ========================================= */}
+
       <section className="reviews-header">
 
         <h1>My Reviews</h1>
@@ -45,12 +50,11 @@ export default function Reviews() {
       {/* =========================================
           REVIEW LIST
           ========================================= */}
+
       <section className="reviews-list">
 
+        {/* REVIEW 1 */}
 
-        {/* =========================================
-            REVIEW 1
-            ========================================= */}
         <article className="review-card">
 
           <h2>Sunrise Boarding House</h2>
@@ -75,9 +79,8 @@ export default function Reviews() {
         </article>
 
 
-        {/* =========================================
-            REVIEW 2
-            ========================================= */}
+        {/* REVIEW 2 */}
+
         <article className="review-card">
 
           <h2>Maple Apartments</h2>
@@ -107,6 +110,7 @@ export default function Reviews() {
       {/* =========================================
           BACK TO PROFILE
           ========================================= */}
+
       <a href="/profile" className="reviews-back-profile">
         ← Back to Profile
       </a>

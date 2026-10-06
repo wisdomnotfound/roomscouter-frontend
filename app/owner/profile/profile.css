@@ -1,0 +1,247 @@
+/* =========================
+   OWNER PROFILE
+========================= */
+
+.owner-profile-page {
+  min-height: 100vh;
+  background: #fffff0;
+  color: #29452b;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.owner-profile-nav {
+  height: 78px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fffff0;
+  border-bottom: 1px solid #c8d2bd;
+}
+
+.owner-logo {
+  width: 300px;
+  height: 80px;
+  max-width: 300px;
+  max-height: 80px;
+  display: block;
+  object-fit: contain;
+}
+
+.owner-profile-links {
+  display: flex;
+  gap: 35px;
+}
+
+.owner-profile-links a {
+  position: relative;
+  text-decoration: none;
+  color: #60735c;
+  font-size: 15px;
+}
+
+.owner-profile-links a:hover {
+  color: #29452b;
+}
+
+.owner-profile-links a.active {
+  color: #29452b;
+  font-weight: 600;
+}
+
+.owner-profile-links a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -12px;
+  height: 2px;
+  background: #78916f;
+}
+
+
+/* =========================
+   PROFILE CONTAINER
+========================= */
+
+.owner-profile-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 55px 25px 80px;
+}
+
+.owner-profile-container > h1 {
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: 500;
+  color: #29452b;
+  margin-bottom: 30px;
+}
+
+
+/* =========================
+   PROFILE CARD
+========================= */
+
+.owner-profile-card {
+  background: #ffffff;
+  border: 1px solid #c5d0bd;
+  border-radius: 16px;
+  padding: 40px 50px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(41, 69, 43, 0.07);
+}
+
+
+/* =========================
+   AVATAR
+========================= */
+
+.owner-avatar {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  border-radius: 50%;
+  background: #e4eadb;
+  overflow: hidden;
+}
+
+.avatar-head {
+  width: 25px;
+  height: 25px;
+  margin-bottom: 5px;
+  border-radius: 50%;
+  background: #78916f;
+}
+
+.avatar-body {
+  width: 48px;
+  height: 30px;
+  border-radius: 25px 25px 0 0;
+  background: #78916f;
+}
+
+.owner-profile-card h2 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 500;
+  color: #29452b;
+  margin-bottom: 7px;
+}
+
+.owner-email {
+  color: #60735c;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+
+/* =========================
+   EDIT BUTTON
+========================= */
+
+.edit-owner-profile {
+  width: 170px;
+  height: 42px;
+  border: none;
+  border-radius: 8px;
+  background: #78916f;
+  color: #fffff0;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.edit-owner-profile:hover {
+  background: #617a59;
+}
+
+
+/* =========================
+   PROFILE MENU
+========================= */
+
+.owner-profile-menu {
+  border-top: 1px solid #d5ddd0;
+  text-align: left;
+}
+
+.owner-profile-menu a {
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8px;
+  text-decoration: none;
+  color: #29452b;
+  font-size: 15px;
+  border-bottom: 1px solid #e0e5dc;
+}
+
+.owner-profile-menu a:hover {
+  background: #f3f6ef;
+}
+
+.owner-profile-menu a span:last-child {
+  font-size: 22px;
+  color: #78916f;
+}
+
+.owner-profile-menu .owner-logout {
+  color: #8a625e;
+}
+
+
+/* =========================
+   BACK TO DASHBOARD
+========================= */
+
+.back-owner-dashboard {
+  display: inline-block;
+  margin-top: 30px;
+  text-decoration: none;
+  color: #60735c;
+  font-size: 14px;
+}
+
+.back-owner-dashboard:hover {
+  color: #29452b;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .owner-profile-nav {
+    padding: 0 20px;
+  }
+
+  .owner-profile-logo {
+    width: 150px;
+  }
+
+  .owner-profile-links {
+    gap: 15px;
+  }
+
+  .owner-profile-container {
+    padding: 40px 20px;
+  }
+
+  .owner-profile-card {
+    padding: 35px 25px;
+  }
+}

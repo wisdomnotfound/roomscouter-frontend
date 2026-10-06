@@ -1,0 +1,332 @@
+/* =========================
+   ADMIN PROPERTIES PAGE
+========================= */
+
+.admin-properties-page {
+  min-height: 100vh;
+  background: #FFFFF0;
+  color: #29452B;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.admin-properties-header {
+  height: 75px;
+  padding: 0 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #FFFEFB;
+  border-bottom: 1px solid #C5D0BD;
+}
+
+.admin-properties-header h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  color: #29452B;
+}
+
+.admin-properties-header div {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.admin-properties-header a {
+  text-decoration: none;
+  color: #78916F;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.admin-properties-header span {
+  color: #60735C;
+  font-size: 14px;
+}
+
+
+/* =========================
+   CONTENT
+========================= */
+
+.admin-properties-container {
+  width: 1100px;
+  max-width: calc(100% - 40px);
+  margin: 45px auto;
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.properties-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.properties-title h2 {
+  margin: 0 0 8px;
+  font-family: Georgia, serif;
+  font-size: 32px;
+  color: #29452B;
+}
+
+.properties-title p {
+  margin: 0;
+  color: #60735C;
+}
+
+.back-admin {
+  text-decoration: none;
+  color: #60735C;
+  font-size: 14px;
+}
+
+.back-admin:hover {
+  color: #29452B;
+}
+
+
+/* =========================
+   FILTER
+========================= */
+
+.property-filter {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.property-filter input,
+.property-filter select {
+  height: 45px;
+  box-sizing: border-box;
+
+  border: 1px solid #B9C6B0;
+  border-radius: 10px;
+
+  background: #FFFEFB;
+  padding: 0 15px;
+
+  font-family: inherit;
+  color: #29452B;
+  outline: none;
+}
+
+.property-filter input {
+  flex: 1;
+}
+
+.property-filter select {
+  width: 180px;
+}
+
+.property-filter input:focus,
+.property-filter select:focus {
+  border-color: #78916F;
+}
+
+
+/* =========================
+   PROPERTY LIST
+========================= */
+
+.admin-property-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+/* =========================
+   PROPERTY CARD
+========================= */
+
+.admin-property-card {
+  min-height: 125px;
+  padding: 18px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  background: #FFFEFB;
+  border: 1px solid #C5D0BD;
+  border-radius: 15px;
+}
+
+
+/* =========================
+   PROPERTY IMAGE
+========================= */
+
+.admin-property-image {
+  width: 150px;
+  height: 100px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #C8D2BD;
+  border-radius: 10px;
+
+  color: #60735C;
+  font-size: 12px;
+}
+
+
+/* =========================
+   PROPERTY INFO
+========================= */
+
+.admin-property-info {
+  flex: 1;
+}
+
+.admin-property-info h3 {
+  margin: 0 0 7px;
+  color: #29452B;
+  font-size: 18px;
+}
+
+.admin-property-info p {
+  margin: 4px 0;
+  color: #60735C;
+  font-size: 14px;
+}
+
+
+/* =========================
+   STATUS
+========================= */
+
+.property-status {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 12px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.pending-status {
+  background: #E4EADB;
+  color: #60735C;
+}
+
+.approved-status {
+  background: #DCE8D8;
+  color: #29452B;
+}
+
+.rejected-status {
+  background: #F0DFDF;
+  color: #8A5555;
+}
+
+
+/* =========================
+   ACTIONS
+========================= */
+
+.admin-property-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100px;
+}
+
+.admin-property-actions button {
+  height: 35px;
+
+  border: 1px solid #B9C6B0;
+  border-radius: 8px;
+
+  background: #FFFEFB;
+  color: #60735C;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.admin-property-actions button:hover {
+  border-color: #78916F;
+  color: #29452B;
+}
+
+.admin-property-actions .approve-button {
+  background: #78916F;
+  border-color: #78916F;
+  color: #FFFFF0;
+}
+
+.admin-property-actions .approve-button:hover {
+  background: #617A59;
+}
+
+.admin-property-actions .reject-button {
+  color: #8A5555;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+  .admin-properties-header {
+    padding: 0 20px;
+  }
+
+  .admin-properties-container {
+    margin: 30px auto;
+  }
+
+  .properties-title {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .property-filter {
+    flex-direction: column;
+  }
+
+  .property-filter select {
+    width: 100%;
+  }
+
+  .admin-property-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-property-image {
+    width: 100%;
+  }
+
+  .admin-property-actions {
+    width: 100%;
+    flex-direction: row;
+  }
+
+  .admin-property-actions button {
+    flex: 1;
+  }
+}

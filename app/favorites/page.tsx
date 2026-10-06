@@ -6,10 +6,7 @@ export default function Favorites() {
   return (
     <main className="favorites-page">
 
-      {/* =========================
-          NAVBAR
-      ========================= */}
-
+      {/* NAVBAR */}
       <nav className="favorites-nav">
 
         {/* LOGO */}
@@ -20,41 +17,29 @@ export default function Favorites() {
           />
         </a>
 
-        {/* PROFILE ICON */}
-        <a href="/profile" className="profile-link">
-          <span>●</span>
-        </a>
-
+       <a href="/profile" className="profile-link">
+  <div className="profile-icon">
+    <div className="avatar-head"></div>
+    <div className="avatar-body"></div>
+  </div>
+</a>
       </nav>
 
 
-      {/* =========================
-          PAGE TITLE
-      ========================= */}
-
+      {/* PAGE TITLE */}
       <section className="favorites-header">
-
         <h1>
           My Favorites <span>(3)</span>
         </h1>
-
       </section>
 
 
-      {/* =========================
-          FAVORITES GRID
-      ========================= */}
-
+      {/* FAVORITES GRID */}
       <section className="favorites-grid">
 
-
-        {/* =========================
-            FAVORITE CARD 1
-        ========================= */}
-
+        {/* FAVORITE CARD 1 */}
         <article className="favorite-card">
 
-          {/* IMAGE */}
           <div className="favorite-image">
             IMAGE
 
@@ -63,20 +48,13 @@ export default function Favorites() {
             </button>
           </div>
 
-          {/* INFORMATION */}
           <div className="favorite-info">
 
-            <h2>
-              Sunrise Boarding House
-            </h2>
+            <h2>Sunrise Boarding House</h2>
 
-            <strong>
-              ₱3,500 / month
-            </strong>
+            <strong>₱3,500 / month</strong>
 
-            <p>
-              0.8 km from campus
-            </p>
+            <p>0.8 km from campus</p>
 
             <div className="favorite-features">
               Wi-Fi · Furnished · AC
@@ -91,13 +69,9 @@ export default function Favorites() {
         </article>
 
 
-        {/* =========================
-            FAVORITE CARD 2
-        ========================= */}
-
+        {/* FAVORITE CARD 2 */}
         <article className="favorite-card">
 
-          {/* IMAGE */}
           <div className="favorite-image">
             IMAGE
 
@@ -106,20 +80,13 @@ export default function Favorites() {
             </button>
           </div>
 
-          {/* INFORMATION */}
           <div className="favorite-info">
 
-            <h2>
-              Riverside Rooms
-            </h2>
+            <h2>Riverside Rooms</h2>
 
-            <strong>
-              ₱3,800 / month
-            </strong>
+            <strong>₱3,800 / month</strong>
 
-            <p>
-              1.0 km from campus
-            </p>
+            <p>1.0 km from campus</p>
 
             <div className="favorite-features">
               Wi-Fi · Furnished · AC
@@ -134,13 +101,9 @@ export default function Favorites() {
         </article>
 
 
-        {/* =========================
-            FAVORITE CARD 3
-        ========================= */}
-
+        {/* FAVORITE CARD 3 */}
         <article className="favorite-card">
 
-          {/* IMAGE */}
           <div className="favorite-image">
             IMAGE
 
@@ -149,20 +112,13 @@ export default function Favorites() {
             </button>
           </div>
 
-          {/* INFORMATION */}
           <div className="favorite-info">
 
-            <h2>
-              Maple Apartments
-            </h2>
+            <h2>Maple Apartments</h2>
 
-            <strong>
-              ₱4,500 / month
-            </strong>
+            <strong>₱4,500 / month</strong>
 
-            <p>
-              1.2 km from campus
-            </p>
+            <p>1.2 km from campus</p>
 
             <div className="favorite-features">
               Wi-Fi · Kitchen · Furnished
@@ -175,7 +131,6 @@ export default function Favorites() {
           </div>
 
         </article>
-
 
       </section>
 
